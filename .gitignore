@@ -1,0 +1,30 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS, editor and secret files
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+
+# Local datasets and derived files (may contain real SMS content)
+dataset/*
+!dataset/persian/
+dataset/persian/*
+!dataset/persian/README.md
+*.zip
+
+# Raw audit snapshots and generated audit output (contains SMS snippets)
+dataset_audit/raw/
+dataset_audit/audit_summary.json
+
+# Generated model results and plots
+results/
+confusion_matrix.png
